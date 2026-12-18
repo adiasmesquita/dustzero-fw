@@ -1,10 +1,10 @@
 {
-  "notes": "Gráfico de corrente, horas de uso e aviso de lâmina",
-  "published": "2026-12-18T20:51:14Z",
+  "notes": "Bluetooth mais leve e mais memória livre",
+  "published": "2026-12-18T23:13:53Z",
   "boards": {
-    "maquina": {"version": "1.4.0", "url": "DustZero_maquina_1.4.0.bin", "size": 1941360, "sha256": "085abb291bf3f906d372b2c3095b12de9a1499853bcff8a95475716af280651c", "md5": "9ee0c2153ed67c99b10d01e736235f31"},
-    "aspirador": {"version": "1.4.0", "url": "DustZero_aspirador_1.4.0.bin", "size": 1941360, "sha256": "a7bafcae5391dfac07c0d6c05296cf33bfa6ff418e315cd66b791c903daec42e", "md5": "4a79dfc2fdfa690caaf63dc110c6c8ed"},
-    "gate": {"version": "1.4.0", "url": "DustZero_gate_1.4.0.bin", "size": 1941360, "sha256": "9b27a730da40b827883e8e34c66b790a60965eb6e398c3667fc4d05824565dd6", "md5": "6668db6650668b1ebd7993f5853e3f8b"},
-    "universal": {"version": "1.4.0", "url": "DustZero_universal_1.4.0.bin", "size": 1942176, "sha256": "625524fff87a251ff51f77b8d69e5a2180277373cb10cd78c30a44806bda20e8", "md5": "3493fb704d6eda628f8ceba1ee6e4462"}
+    "maquina": {"version": "1.4.2", "url": "DustZero_maquina_1.4.2.bin", "size": 1454496, "sha256": "a2659afc0573cf7474142d53cfe8c94800c9f91b28d5a55f0344f97774d28ed5", "md5": "fbbca443ad30e0c12ee6d4868a44d968"},
+    "aspirador": {"version": "1.4.2", "url": "DustZero_aspirador_1.4.2.bin", "size": 1454496, "sha256": "8b9705e72f20d54af3489023515f2cb24f026de8710d5e0d25e6e33b131a7ca8", "md5": "bdce21074ff433eeaea5698a6a58babd"},
+    "gate": {"version": "1.4.2", "url": "DustZero_gate_1.4.2.bin", "size": 1454496, "sha256": "bc083d9b2a92ea0b415b41d67b97ced5e731667430b522528114f976fa3c6d6a", "md5": "74eb87bfaf33c1d7cf445ba86fbe1a4f"},
+    "universal": {"version": "1.4.2", "url": "DustZero_universal_1.4.2.bin", "size": 1455264, "sha256": "6331b6e780a05408d94ad0f036c36cd7552a2a0c577745d4aa0db8cafd8d7792", "md5": "504e16428b80a090d1aed460124e86ce"}
   }
 }
