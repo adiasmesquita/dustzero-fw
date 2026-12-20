@@ -1,10 +1,10 @@
 {
-  "notes": "Bluetooth mais leve e mais memória livre",
-  "published": "2026-12-18T23:13:53Z",
+  "notes": "Alexa só no aspirador e nos gates, como interruptor. Tela de WiFi com o visual DustZero.",
+  "published": "2026-12-20T14:26:20Z",
   "boards": {
-    "maquina": {"version": "1.4.2", "url": "DustZero_maquina_1.4.2.bin", "size": 1454496, "sha256": "a2659afc0573cf7474142d53cfe8c94800c9f91b28d5a55f0344f97774d28ed5", "md5": "fbbca443ad30e0c12ee6d4868a44d968"},
-    "aspirador": {"version": "1.4.2", "url": "DustZero_aspirador_1.4.2.bin", "size": 1454496, "sha256": "8b9705e72f20d54af3489023515f2cb24f026de8710d5e0d25e6e33b131a7ca8", "md5": "bdce21074ff433eeaea5698a6a58babd"},
-    "gate": {"version": "1.4.2", "url": "DustZero_gate_1.4.2.bin", "size": 1454496, "sha256": "bc083d9b2a92ea0b415b41d67b97ced5e731667430b522528114f976fa3c6d6a", "md5": "74eb87bfaf33c1d7cf445ba86fbe1a4f"},
-    "universal": {"version": "1.4.2", "url": "DustZero_universal_1.4.2.bin", "size": 1455264, "sha256": "6331b6e780a05408d94ad0f036c36cd7552a2a0c577745d4aa0db8cafd8d7792", "md5": "504e16428b80a090d1aed460124e86ce"}
+    "maquina": {"version": "1.4.3", "url": "DustZero_maquina_1.4.3.bin", "size": 1458912, "sha256": "d234a9def617b671a1cfe487f3a1c9aeda1a0050a7b052eb756db56d8bfde68e", "md5": "51a49cf59f3e524060e070ba7011f798"},
+    "aspirador": {"version": "1.4.3", "url": "DustZero_aspirador_1.4.3.bin", "size": 1458912, "sha256": "1c16db99d98338522139343f4addbc7d6df921d7a1691a60096503d8e3909e48", "md5": "f7833f37298082016137410c94b4d62c"},
+    "gate": {"version": "1.4.3", "url": "DustZero_gate_1.4.3.bin", "size": 1458912, "sha256": "fcde8725a8d661e4a04b4ab10b9e5a6ff9d55cf7d4ba300949b77e7c5c99c092", "md5": "ef583b9401386c7b5d0abed646f588a3"},
+    "universal": {"version": "1.4.3", "url": "DustZero_universal_1.4.3.bin", "size": 1459776, "sha256": "7c5d4acabd61a5ee532956834b909e28812382a3fa3bb9697ed35fa7df1f8c28", "md5": "2159f33f5c1b4290324d3240a286eead"}
   }
 }
