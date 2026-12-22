@@ -1,10 +1,10 @@
 {
-  "notes": "Páginas das placas com as cores do app e o logo DustZero.",
-  "published": "2026-12-22T00:39:58Z",
+  "notes": "Restaurar de fábrica agora apaga também o WiFi. Páginas com as cores do app e o logo DustZero.",
+  "published": "2026-12-22T01:15:57Z",
   "boards": {
-    "maquina": {"version": "1.4.4", "url": "DustZero_maquina_1.4.4.bin", "size": 1463280, "sha256": "cd67021730d61cf07c2905e1327e284260184cfa0795da03bacf42a6d1a3e2c7", "md5": "998e9ee829945396fe3e003b5b9a43d8"},
-    "aspirador": {"version": "1.4.4", "url": "DustZero_aspirador_1.4.4.bin", "size": 1463280, "sha256": "96032f4e01f9379c0ce3d66519dfa3f72002777beaa159477eee54cb92ea7074", "md5": "603c42c28e7b1962291e159e3fab05bb"},
-    "gate": {"version": "1.4.4", "url": "DustZero_gate_1.4.4.bin", "size": 1463280, "sha256": "dde5b2a5e76f02f3d0f38d2dc678b166ba48e8403e4a72752094cef0f718a4a8", "md5": "c5d95c9e1ee17ae2c8a249279eed6d23"},
-    "universal": {"version": "1.4.4", "url": "DustZero_universal_1.4.4.bin", "size": 1464112, "sha256": "6c44d9af12041c75d1cc16b881705674ca93a866429a8efefa29a11d7d95448e", "md5": "4b889bea7b8679c2c786df8f50df5c98"}
+    "maquina": {"version": "1.4.5", "url": "DustZero_maquina_1.4.5.bin", "size": 1463472, "sha256": "4ebedb4b0868117dcf12c659356b2c59b364e0ad891b72b57a879917ddc123cb", "md5": "bd6fa2dc11303c7b3622b25576e64ece"},
+    "aspirador": {"version": "1.4.5", "url": "DustZero_aspirador_1.4.5.bin", "size": 1463472, "sha256": "edda04656b4926f56f47ccf59a8ce3824e9fcdb98a5f5b0cae594159413c67d7", "md5": "cd11b29e8b40d1c5c6967913c98ec676"},
+    "gate": {"version": "1.4.5", "url": "DustZero_gate_1.4.5.bin", "size": 1463472, "sha256": "d5967e0cb9c4c0873a65ce1c0f073e63e0f3e1207304befcceaab9ac37954006", "md5": "bee9801c1f24600e7f7980f044ad67aa"},
+    "universal": {"version": "1.4.5", "url": "DustZero_universal_1.4.5.bin", "size": 1464304, "sha256": "6a4748ea16a5460677dd199c6931f47a832d0dd6479c25fb6b00138901a95689", "md5": "276ba37861d3e079487c6da21ccfd205"}
   }
 }
