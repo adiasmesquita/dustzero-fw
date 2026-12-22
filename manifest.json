@@ -1,10 +1,10 @@
 {
-  "notes": "Alexa só no aspirador e nos gates, como interruptor. Tela de WiFi com o visual DustZero.",
-  "published": "2026-12-20T14:26:20Z",
+  "notes": "Páginas das placas com as cores do app e o logo DustZero.",
+  "published": "2026-12-22T00:39:58Z",
   "boards": {
-    "maquina": {"version": "1.4.3", "url": "DustZero_maquina_1.4.3.bin", "size": 1458912, "sha256": "d234a9def617b671a1cfe487f3a1c9aeda1a0050a7b052eb756db56d8bfde68e", "md5": "51a49cf59f3e524060e070ba7011f798"},
-    "aspirador": {"version": "1.4.3", "url": "DustZero_aspirador_1.4.3.bin", "size": 1458912, "sha256": "1c16db99d98338522139343f4addbc7d6df921d7a1691a60096503d8e3909e48", "md5": "f7833f37298082016137410c94b4d62c"},
-    "gate": {"version": "1.4.3", "url": "DustZero_gate_1.4.3.bin", "size": 1458912, "sha256": "fcde8725a8d661e4a04b4ab10b9e5a6ff9d55cf7d4ba300949b77e7c5c99c092", "md5": "ef583b9401386c7b5d0abed646f588a3"},
-    "universal": {"version": "1.4.3", "url": "DustZero_universal_1.4.3.bin", "size": 1459776, "sha256": "7c5d4acabd61a5ee532956834b909e28812382a3fa3bb9697ed35fa7df1f8c28", "md5": "2159f33f5c1b4290324d3240a286eead"}
+    "maquina": {"version": "1.4.4", "url": "DustZero_maquina_1.4.4.bin", "size": 1463280, "sha256": "cd67021730d61cf07c2905e1327e284260184cfa0795da03bacf42a6d1a3e2c7", "md5": "998e9ee829945396fe3e003b5b9a43d8"},
+    "aspirador": {"version": "1.4.4", "url": "DustZero_aspirador_1.4.4.bin", "size": 1463280, "sha256": "96032f4e01f9379c0ce3d66519dfa3f72002777beaa159477eee54cb92ea7074", "md5": "603c42c28e7b1962291e159e3fab05bb"},
+    "gate": {"version": "1.4.4", "url": "DustZero_gate_1.4.4.bin", "size": 1463280, "sha256": "dde5b2a5e76f02f3d0f38d2dc678b166ba48e8403e4a72752094cef0f718a4a8", "md5": "c5d95c9e1ee17ae2c8a249279eed6d23"},
+    "universal": {"version": "1.4.4", "url": "DustZero_universal_1.4.4.bin", "size": 1464112, "sha256": "6c44d9af12041c75d1cc16b881705674ca93a866429a8efefa29a11d7d95448e", "md5": "4b889bea7b8679c2c786df8f50df5c98"}
   }
 }
