@@ -1,10 +1,10 @@
 {
-  "notes": "Restaurar de fábrica agora apaga também o WiFi. Páginas com as cores do app e o logo DustZero.",
-  "published": "2026-12-22T01:15:57Z",
+  "notes": "Restaurar de fábrica pelo botão (segure 4 s ao ligar) agora apaga também o nome e os ajustes. Portal de WiFi mais estável e avisos no display.",
+  "published": "2026-12-23T01:57:35Z",
   "boards": {
-    "maquina": {"version": "1.4.5", "url": "DustZero_maquina_1.4.5.bin", "size": 1463472, "sha256": "4ebedb4b0868117dcf12c659356b2c59b364e0ad891b72b57a879917ddc123cb", "md5": "bd6fa2dc11303c7b3622b25576e64ece"},
-    "aspirador": {"version": "1.4.5", "url": "DustZero_aspirador_1.4.5.bin", "size": 1463472, "sha256": "edda04656b4926f56f47ccf59a8ce3824e9fcdb98a5f5b0cae594159413c67d7", "md5": "cd11b29e8b40d1c5c6967913c98ec676"},
-    "gate": {"version": "1.4.5", "url": "DustZero_gate_1.4.5.bin", "size": 1463472, "sha256": "d5967e0cb9c4c0873a65ce1c0f073e63e0f3e1207304befcceaab9ac37954006", "md5": "bee9801c1f24600e7f7980f044ad67aa"},
-    "universal": {"version": "1.4.5", "url": "DustZero_universal_1.4.5.bin", "size": 1464304, "sha256": "6a4748ea16a5460677dd199c6931f47a832d0dd6479c25fb6b00138901a95689", "md5": "276ba37861d3e079487c6da21ccfd205"}
+    "maquina": {"version": "1.4.6", "url": "DustZero_maquina_1.4.6.bin", "size": 1467216, "sha256": "50da9f84f363f8c13bd5f1994a4724913725caef460635ec9ca17fc11da96069", "md5": "902f9014f9d621acfba1213c147f45b6"},
+    "aspirador": {"version": "1.4.6", "url": "DustZero_aspirador_1.4.6.bin", "size": 1467216, "sha256": "75b18f214848c7f14ca2915b6b2aabdc5fcb37ffe982e7de7dda28d864f885ca", "md5": "9f7bb9266cc7304bf536043d20399ca3"},
+    "gate": {"version": "1.4.6", "url": "DustZero_gate_1.4.6.bin", "size": 1467216, "sha256": "726380dcb2fc3f68fe4e65bccd0c7052eeab91327567bfec155ab629211ae663", "md5": "c6efb8af7c4e8359345cab709064fc8c"},
+    "universal": {"version": "1.4.6", "url": "DustZero_universal_1.4.6.bin", "size": 1468336, "sha256": "0b22d97353017b87af06373179335ac37b11512dd887ed202a6a3b58911c8004", "md5": "da0b3feacc7e1a1402bd398274686bf4"}
   }
 }
