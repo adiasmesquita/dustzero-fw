@@ -1,10 +1,10 @@
 {
-  "notes": "Restaurar de fábrica pelo botão (segure 4 s ao ligar) agora apaga também o nome e os ajustes. Portal de WiFi mais estável e avisos no display.",
-  "published": "2026-12-23T01:57:35Z",
+  "notes": "Gire o botão na tela principal para ver IP, endereço .local, WiFi e sinal da placa. No aspirador, Automático/Ligado/Desligado agora fica no menu do botão.",
+  "published": "2026-12-23T02:39:14Z",
   "boards": {
-    "maquina": {"version": "1.4.6", "url": "DustZero_maquina_1.4.6.bin", "size": 1467216, "sha256": "50da9f84f363f8c13bd5f1994a4724913725caef460635ec9ca17fc11da96069", "md5": "902f9014f9d621acfba1213c147f45b6"},
-    "aspirador": {"version": "1.4.6", "url": "DustZero_aspirador_1.4.6.bin", "size": 1467216, "sha256": "75b18f214848c7f14ca2915b6b2aabdc5fcb37ffe982e7de7dda28d864f885ca", "md5": "9f7bb9266cc7304bf536043d20399ca3"},
-    "gate": {"version": "1.4.6", "url": "DustZero_gate_1.4.6.bin", "size": 1467216, "sha256": "726380dcb2fc3f68fe4e65bccd0c7052eeab91327567bfec155ab629211ae663", "md5": "c6efb8af7c4e8359345cab709064fc8c"},
-    "universal": {"version": "1.4.6", "url": "DustZero_universal_1.4.6.bin", "size": 1468336, "sha256": "0b22d97353017b87af06373179335ac37b11512dd887ed202a6a3b58911c8004", "md5": "da0b3feacc7e1a1402bd398274686bf4"}
+    "maquina": {"version": "1.4.7", "url": "DustZero_maquina_1.4.7.bin", "size": 1469312, "sha256": "ce33e7a49046775c8db45501882271a95b5bda34d6afe68dd5d6a3afa9fac658", "md5": "d8accc5126367ae7e63e46c6e2fff749"},
+    "aspirador": {"version": "1.4.7", "url": "DustZero_aspirador_1.4.7.bin", "size": 1469312, "sha256": "d2e53e079b87345df584c5bf2ede4e1c567b058453b6630579b19685776af68e", "md5": "554028e9f35f22131dd14cd597408302"},
+    "gate": {"version": "1.4.7", "url": "DustZero_gate_1.4.7.bin", "size": 1469312, "sha256": "ab779ae1be1a0f7ce5e3655d41435292e430f3ecbbc94255c0ac70493a414430", "md5": "0c2358db70d7566f3e3d0a7de05b98cd"},
+    "universal": {"version": "1.4.7", "url": "DustZero_universal_1.4.7.bin", "size": 1470384, "sha256": "f37add002d1d90020ef7ff4d95ed0e01e9d4293f3dbaf72b249a198df2052d60", "md5": "d17316d616d9b6fb5a64dd01c35722ba"}
   }
 }
