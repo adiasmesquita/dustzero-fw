@@ -1,10 +1,10 @@
 {
-  "notes": "Gire o botão na tela principal para ver IP, endereço .local, WiFi e sinal da placa. No aspirador, Automático/Ligado/Desligado agora fica no menu do botão.",
-  "published": "2026-12-23T02:39:14Z",
+  "notes": "O endereço .local agora segue sempre o nome da placa (uma placa chamada Gate vira gate.local).",
+  "published": "2026-12-23T03:03:35Z",
   "boards": {
-    "maquina": {"version": "1.4.7", "url": "DustZero_maquina_1.4.7.bin", "size": 1469312, "sha256": "ce33e7a49046775c8db45501882271a95b5bda34d6afe68dd5d6a3afa9fac658", "md5": "d8accc5126367ae7e63e46c6e2fff749"},
-    "aspirador": {"version": "1.4.7", "url": "DustZero_aspirador_1.4.7.bin", "size": 1469312, "sha256": "d2e53e079b87345df584c5bf2ede4e1c567b058453b6630579b19685776af68e", "md5": "554028e9f35f22131dd14cd597408302"},
-    "gate": {"version": "1.4.7", "url": "DustZero_gate_1.4.7.bin", "size": 1469312, "sha256": "ab779ae1be1a0f7ce5e3655d41435292e430f3ecbbc94255c0ac70493a414430", "md5": "0c2358db70d7566f3e3d0a7de05b98cd"},
-    "universal": {"version": "1.4.7", "url": "DustZero_universal_1.4.7.bin", "size": 1470384, "sha256": "f37add002d1d90020ef7ff4d95ed0e01e9d4293f3dbaf72b249a198df2052d60", "md5": "d17316d616d9b6fb5a64dd01c35722ba"}
+    "maquina": {"version": "1.4.8", "url": "DustZero_maquina_1.4.8.bin", "size": 1469232, "sha256": "507e42f38ba7d6e0f8ef0a26c29fd5e18ebf389fd6436964c3a4b982498bc8fd", "md5": "be1d5dbee3a50a24568cf042549507be"},
+    "aspirador": {"version": "1.4.8", "url": "DustZero_aspirador_1.4.8.bin", "size": 1469232, "sha256": "60d3d573795447e4f6df56edf835d58c67452c1ca9ced19e7aab10f2105f3546", "md5": "d098c722ea349f32407bd2cbcae975cf"},
+    "gate": {"version": "1.4.8", "url": "DustZero_gate_1.4.8.bin", "size": 1469232, "sha256": "b71ca13ee31a107082eee84fe2252ae71c450f24caae7e9f5c6fb045dc616b3b", "md5": "bd7c3289b35c7e81fd4eb9a69ff7b7de"},
+    "universal": {"version": "1.4.8", "url": "DustZero_universal_1.4.8.bin", "size": 1470304, "sha256": "9acb97aea912c255f727b4bce9bb4f66db50f897fded16706fa69743a7d14d46", "md5": "eafcc30bdbf5a030a1445c68d978aa9d"}
   }
 }
