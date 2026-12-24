@@ -1,10 +1,10 @@
 {
-  "notes": "O endereço .local agora segue sempre o nome da placa (uma placa chamada Gate vira gate.local).",
-  "published": "2026-12-23T03:03:35Z",
+  "notes": "Os textos do display e da página agora dizem \"módulo\" no lugar de \"placa\".",
+  "published": "2026-12-24T03:19:49Z",
   "boards": {
-    "maquina": {"version": "1.4.8", "url": "DustZero_maquina_1.4.8.bin", "size": 1469232, "sha256": "507e42f38ba7d6e0f8ef0a26c29fd5e18ebf389fd6436964c3a4b982498bc8fd", "md5": "be1d5dbee3a50a24568cf042549507be"},
-    "aspirador": {"version": "1.4.8", "url": "DustZero_aspirador_1.4.8.bin", "size": 1469232, "sha256": "60d3d573795447e4f6df56edf835d58c67452c1ca9ced19e7aab10f2105f3546", "md5": "d098c722ea349f32407bd2cbcae975cf"},
-    "gate": {"version": "1.4.8", "url": "DustZero_gate_1.4.8.bin", "size": 1469232, "sha256": "b71ca13ee31a107082eee84fe2252ae71c450f24caae7e9f5c6fb045dc616b3b", "md5": "bd7c3289b35c7e81fd4eb9a69ff7b7de"},
-    "universal": {"version": "1.4.8", "url": "DustZero_universal_1.4.8.bin", "size": 1470304, "sha256": "9acb97aea912c255f727b4bce9bb4f66db50f897fded16706fa69743a7d14d46", "md5": "eafcc30bdbf5a030a1445c68d978aa9d"}
+    "maquina": {"version": "1.4.9", "url": "DustZero_maquina_1.4.9.bin", "size": 1469904, "sha256": "84f684209aa24ecee42f111bd70a4226cff9ae4886cf76b5d07f1106ff506f8f", "md5": "8a68796b0e28e0aaf53367137acd1b2a"},
+    "aspirador": {"version": "1.4.9", "url": "DustZero_aspirador_1.4.9.bin", "size": 1469904, "sha256": "8e9f5fb8de7ed63b5757fffeab1230ee788c22d171a4fad6b6a8297826ac11ed", "md5": "7daffb1a38498099166c06e134bbaaa9"},
+    "gate": {"version": "1.4.9", "url": "DustZero_gate_1.4.9.bin", "size": 1469904, "sha256": "bee4f5af3853565ac295e5ace48b62fd0d0fa2881e49eb41187666d8cc327dcc", "md5": "0611163dd49df8d3adccb649dc49ed11"},
+    "universal": {"version": "1.4.9", "url": "DustZero_universal_1.4.9.bin", "size": 1470976, "sha256": "a8e2a1e82174800dff9e13598617ed68d7dc0356e00b9a95d8e67cefcd805c03", "md5": "129bdf5391160671cc313062a212e859"}
   }
 }
